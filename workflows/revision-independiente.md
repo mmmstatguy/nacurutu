@@ -1,0 +1,3 @@
+# Segunda lectura opcional
+
+D usa un único agente. E agrega una sesión independiente solo ante pedido expreso o una decisión difícil que cambie la respuesta central. Compartí el mínimo material necesario y los mismos objetivos. Si se elige diseño, ocultá la elección inicial y el dictamen previo. Para dos jurados, cuando haya delegación autorizada, asigná a uno dirección y a otro identificación y evidencia, con acceso de lectura y sin compartir conclusiones. Exigí pasajes, argumentos y la mejor defensa de la interpretación rival. Compará una vez por criterio y resolvé con la evidencia. Registrá qué desacuerdo persiste. Si la plataforma carece de delegación, ofrecé un contraste secuencial y declaralo como una única lectura.

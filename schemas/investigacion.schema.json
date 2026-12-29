@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "proyecto",
+    "version",
+    "elementos"
+  ],
+  "properties": {
+    "proyecto": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "elementos": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "tipo",
+          "texto",
+          "ubicacion",
+          "estado",
+          "depende"
+        ],
+        "properties": {
+          "tipo": {
+            "enum": [
+              "pregunta",
+              "hipotesis",
+              "variable",
+              "metodologia",
+              "resultado",
+              "evidencia",
+              "conclusion",
+              "decision",
+              "limitacion",
+              "observacion"
+            ]
+          },
+          "estado": {
+            "enum": [
+              "vigente",
+              "pendiente",
+              "parcial",
+              "resuelta",
+              "resuelta por acotación",
+              "por verificar"
+            ]
+          },
+          "depende": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "texto": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ubicacion": {
+            "type": "string",
+            "minLength": 1
+          },
+          "huella": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "proyecto": "Museos sintéticos",
+  "version": "2",
+  "elementos": {
+    "P1": {
+      "tipo": "pregunta",
+      "texto": "¿Cambió la proporción local en junio?",
+      "ubicacion": "§1",
+      "estado": "vigente",
+      "depende": []
+    },
+    "D1": {
+      "tipo": "evidencia",
+      "texto": "30 % en 2019 y 34 % en 2024",
+      "ubicacion": "Tabla 1",
+      "estado": "vigente",
+      "depende": []
+    },
+    "M1": {
+      "tipo": "metodologia",
+      "texto": "Diferencia en puntos entre dos cortes",
+      "ubicacion": "§2",
+      "estado": "vigente",
+      "depende": [
+        "P1"
+      ]
+    },
+    "R1": {
+      "tipo": "resultado",
+      "texto": "Aumento de nueve puntos",
+      "ubicacion": "§3",
+      "estado": "vigente",
+      "depende": [
+        "D1",
+        "M1"
+      ]
+    },
+    "C1": {
+      "tipo": "conclusion",
+      "texto": "La fracción local aumentó entre cortes de junio",
+      "ubicacion": "§4",
+      "estado": "vigente",
+      "depende": [
+        "R1"
+      ]
+    },
+    "O1": {
+      "tipo": "observacion",
+      "texto": "Sostener el alcance temporal",
+      "ubicacion": "Dictamen 1",
+      "estado": "vigente",
+      "depende": [
+        "C1"
+      ]
+    },
+    "A1": {
+      "tipo": "decision",
+      "texto": "No medir trayectorias individuales",
+      "ubicacion": "Acta 1",
+      "estado": "vigente",
+      "depende": [
+        "P1"
+      ]
+    }
+  }
+}

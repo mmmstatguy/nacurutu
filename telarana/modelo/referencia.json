@@ -1,0 +1,632 @@
+{
+  "empirico": {
+    "version": "v3.2",
+    "n_articulos": 18,
+    "nodos": {
+      "N0": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N1": {
+        "proporcion": 0.94,
+        "clase": "esencial"
+      },
+      "N2": {
+        "proporcion": 0.97,
+        "clase": "esencial"
+      },
+      "N3": {
+        "proporcion": 0.94,
+        "clase": "esencial"
+      },
+      "N4": {
+        "proporcion": 0.94,
+        "clase": "esencial"
+      },
+      "N5": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N6": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N7": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N8": {
+        "proporcion": 0.94,
+        "clase": "esencial"
+      },
+      "N9": {
+        "proporcion": 0.86,
+        "clase": "esencial"
+      },
+      "N10": {
+        "proporcion": 0.94,
+        "clase": "esencial"
+      },
+      "N11": {
+        "proporcion": 0.97,
+        "clase": "esencial"
+      },
+      "N12": {
+        "proporcion": 0.83,
+        "clase": "esencial"
+      },
+      "N13": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N14": {
+        "proporcion": 0.72,
+        "clase": "habitual"
+      }
+    },
+    "conexiones": {
+      "E1": {
+        "de": "N1",
+        "a": "N0",
+        "proporcion": 0.94,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.74,
+          0.99
+        ],
+        "explicitud_esperada": "basta implícita",
+        "norma_tesis": ""
+      },
+      "E2": {
+        "de": "N2",
+        "a": "N0",
+        "proporcion": 0.94,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.74,
+          0.99
+        ],
+        "explicitud_esperada": "explícita o implícita",
+        "norma_tesis": ""
+      },
+      "E3": {
+        "de": "N3",
+        "a": "N4",
+        "proporcion": 0.89,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.67,
+          0.97
+        ],
+        "explicitud_esperada": "explícita o implícita",
+        "norma_tesis": ""
+      },
+      "E4": {
+        "de": "N0",
+        "a": "N4",
+        "proporcion": 0.94,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.74,
+          0.99
+        ],
+        "explicitud_esperada": "basta implícita",
+        "norma_tesis": "las hipótesis tienen que formularse como respuesta a la pregunta"
+      },
+      "E5": {
+        "de": "N4",
+        "a": "N6",
+        "proporcion": 1.0,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.82,
+          1.0
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": ""
+      },
+      "E6": {
+        "de": "N5",
+        "a": "N6",
+        "proporcion": 1.0,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.82,
+          1.0
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": ""
+      },
+      "E7": {
+        "de": "N6",
+        "a": "N7",
+        "proporcion": 1.0,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.82,
+          1.0
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": ""
+      },
+      "E8": {
+        "de": "N7",
+        "a": "N4",
+        "proporcion": 1.0,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.82,
+          1.0
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": "la discusión dice qué se respondió y con qué fuerza"
+      },
+      "E9": {
+        "de": "N7",
+        "a": "N3",
+        "proporcion": 0.97,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.78,
+          1.0
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": ""
+      },
+      "E10": {
+        "de": "N8",
+        "a": "N7",
+        "proporcion": 0.94,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.74,
+          0.99
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": ""
+      },
+      "E11": {
+        "de": "N9",
+        "a": "N3",
+        "proporcion": 0.81,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.58,
+          0.93
+        ],
+        "explicitud_esperada": "explícita o implícita",
+        "norma_tesis": ""
+      },
+      "E12": {
+        "de": "N7",
+        "a": "N10",
+        "proporcion": 0.92,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.71,
+          0.98
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": "la discusión contrasta los hallazgos con los antecedentes"
+      },
+      "E13": {
+        "de": "N10",
+        "a": "N2",
+        "proporcion": 0.75,
+        "clase": "habitual",
+        "clase_articulos": "habitual",
+        "ic95": [
+          0.52,
+          0.89
+        ],
+        "explicitud_esperada": "basta implícita",
+        "norma_tesis": ""
+      },
+      "E14": {
+        "de": "N6",
+        "a": "N11",
+        "proporcion": 0.97,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.78,
+          1.0
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": "las limitaciones salen de los métodos elegidos"
+      },
+      "E15": {
+        "de": "N11",
+        "a": "N13",
+        "proporcion": 0.83,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.61,
+          0.94
+        ],
+        "explicitud_esperada": "explícita o implícita",
+        "norma_tesis": "las limitaciones condicionan la conclusión"
+      },
+      "E16": {
+        "de": "N7",
+        "a": "N12",
+        "proporcion": 0.81,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.58,
+          0.93
+        ],
+        "explicitud_esperada": "explícita o implícita",
+        "norma_tesis": "cada implicancia sale de un resultado"
+      },
+      "E17": {
+        "de": "N11",
+        "a": "N12",
+        "proporcion": 0.5,
+        "clase": "habitual",
+        "clase_articulos": "habitual",
+        "ic95": [
+          0.29,
+          0.71
+        ],
+        "explicitud_esperada": "basta implícita",
+        "norma_tesis": ""
+      },
+      "E18": {
+        "de": "N13",
+        "a": "N0",
+        "proporcion": 1.0,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.82,
+          1.0
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": "la conclusión responde la pregunta original"
+      },
+      "E19": {
+        "de": "N13",
+        "a": "N14",
+        "proporcion": 0.61,
+        "clase": "habitual",
+        "clase_articulos": "habitual",
+        "ic95": [
+          0.39,
+          0.8
+        ],
+        "explicitud_esperada": "basta implícita",
+        "norma_tesis": ""
+      }
+    }
+  },
+  "descriptivo": {
+    "version": "v3.2",
+    "n_articulos": 8,
+    "nodos": {
+      "N0": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N1": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N2": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N3": {
+        "proporcion": 0.69,
+        "clase": "habitual"
+      },
+      "N4": {
+        "proporcion": 0.69,
+        "clase": "habitual"
+      },
+      "N5": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N6": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N7": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N8": {
+        "proporcion": 0.94,
+        "clase": "esencial"
+      },
+      "N9": {
+        "proporcion": 0.75,
+        "clase": "habitual"
+      },
+      "N10": {
+        "proporcion": 0.88,
+        "clase": "esencial"
+      },
+      "N11": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N12": {
+        "proporcion": 1.0,
+        "clase": "esencial"
+      },
+      "N13": {
+        "proporcion": 0.94,
+        "clase": "esencial"
+      },
+      "N14": {
+        "proporcion": 0.81,
+        "clase": "esencial"
+      }
+    },
+    "conexiones": {
+      "E1": {
+        "de": "N1",
+        "a": "N0",
+        "proporcion": 1.0,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.68,
+          1.0
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": ""
+      },
+      "E2": {
+        "de": "N2",
+        "a": "N0",
+        "proporcion": 1.0,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.68,
+          1.0
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": ""
+      },
+      "E3": {
+        "de": "N3",
+        "a": "N4",
+        "proporcion": 0.62,
+        "clase": "habitual",
+        "clase_articulos": "habitual",
+        "ic95": [
+          0.31,
+          0.86
+        ],
+        "explicitud_esperada": "basta implícita",
+        "norma_tesis": ""
+      },
+      "E4": {
+        "de": "N0",
+        "a": "N4",
+        "proporcion": 0.69,
+        "clase": "exigida en tesis",
+        "clase_articulos": "habitual",
+        "ic95": [
+          0.36,
+          0.9
+        ],
+        "explicitud_esperada": "basta implícita",
+        "norma_tesis": "las hipótesis tienen que formularse como respuesta a la pregunta"
+      },
+      "E5": {
+        "de": "N4",
+        "a": "N6",
+        "proporcion": 0.69,
+        "clase": "habitual",
+        "clase_articulos": "habitual",
+        "ic95": [
+          0.36,
+          0.9
+        ],
+        "explicitud_esperada": "explícita o implícita",
+        "norma_tesis": ""
+      },
+      "E6": {
+        "de": "N5",
+        "a": "N6",
+        "proporcion": 1.0,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.68,
+          1.0
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": ""
+      },
+      "E7": {
+        "de": "N6",
+        "a": "N7",
+        "proporcion": 1.0,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.68,
+          1.0
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": ""
+      },
+      "E8": {
+        "de": "N7",
+        "a": "N4",
+        "proporcion": 0.69,
+        "clase": "exigida en tesis",
+        "clase_articulos": "habitual",
+        "ic95": [
+          0.36,
+          0.9
+        ],
+        "explicitud_esperada": "explícita o implícita",
+        "norma_tesis": "la discusión dice qué se respondió y con qué fuerza"
+      },
+      "E9": {
+        "de": "N7",
+        "a": "N3",
+        "proporcion": 0.81,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.47,
+          0.96
+        ],
+        "explicitud_esperada": "explícita o implícita",
+        "norma_tesis": ""
+      },
+      "E10": {
+        "de": "N8",
+        "a": "N7",
+        "proporcion": 0.94,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.6,
+          0.99
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": ""
+      },
+      "E11": {
+        "de": "N9",
+        "a": "N3",
+        "proporcion": 0.62,
+        "clase": "habitual",
+        "clase_articulos": "habitual",
+        "ic95": [
+          0.31,
+          0.86
+        ],
+        "explicitud_esperada": "explícita o implícita",
+        "norma_tesis": ""
+      },
+      "E12": {
+        "de": "N7",
+        "a": "N10",
+        "proporcion": 0.88,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.53,
+          0.98
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": "la discusión contrasta los hallazgos con los antecedentes"
+      },
+      "E13": {
+        "de": "N10",
+        "a": "N2",
+        "proporcion": 0.69,
+        "clase": "habitual",
+        "clase_articulos": "habitual",
+        "ic95": [
+          0.36,
+          0.9
+        ],
+        "explicitud_esperada": "basta implícita",
+        "norma_tesis": ""
+      },
+      "E14": {
+        "de": "N6",
+        "a": "N11",
+        "proporcion": 1.0,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.68,
+          1.0
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": "las limitaciones salen de los métodos elegidos"
+      },
+      "E15": {
+        "de": "N11",
+        "a": "N13",
+        "proporcion": 0.88,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.53,
+          0.98
+        ],
+        "explicitud_esperada": "explícita o implícita",
+        "norma_tesis": "las limitaciones condicionan la conclusión"
+      },
+      "E16": {
+        "de": "N7",
+        "a": "N12",
+        "proporcion": 0.94,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.6,
+          0.99
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": "cada implicancia sale de un resultado"
+      },
+      "E17": {
+        "de": "N11",
+        "a": "N12",
+        "proporcion": 0.38,
+        "clase": "opcional",
+        "clase_articulos": "opcional",
+        "ic95": [
+          0.14,
+          0.69
+        ],
+        "explicitud_esperada": "basta implícita",
+        "norma_tesis": ""
+      },
+      "E18": {
+        "de": "N13",
+        "a": "N0",
+        "proporcion": 0.94,
+        "clase": "esencial",
+        "clase_articulos": "esencial",
+        "ic95": [
+          0.6,
+          0.99
+        ],
+        "explicitud_esperada": "explícita",
+        "norma_tesis": "la conclusión responde la pregunta original"
+      },
+      "E19": {
+        "de": "N13",
+        "a": "N14",
+        "proporcion": 0.75,
+        "clase": "habitual",
+        "clase_articulos": "habitual",
+        "ic95": [
+          0.41,
+          0.93
+        ],
+        "explicitud_esperada": "explícita o implícita",
+        "norma_tesis": ""
+      }
+    }
+  }
+}

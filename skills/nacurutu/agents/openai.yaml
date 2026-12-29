@@ -1,0 +1,7 @@
+interface:
+  display_name: "Nacurutu"
+  short_description: "Asistente de investigación académica"
+  icon_small: "../../assets/icon-128.png"
+  icon_large: "../../assets/icon-512.png"
+  brand_color: "#123D35"
+  default_prompt: "Usá $nacurutu para revisar mi investigación y mostrar la cobertura de las ocho habilidades."

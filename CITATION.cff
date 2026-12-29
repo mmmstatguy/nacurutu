@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Citá el uso sustancial de Nacurutu. Cite substantial use of Nacurutu."
+title: "Nacurutu"
+type: software
+version: "1.0.0"
+repository-code: "https://github.com/mmmstatguy/nacurutu"
+url: "https://github.com/mmmstatguy/nacurutu/releases/tag/v1.0.0"
+authors:
+  - family-names: "Heredia"
+    given-names: "Juan"
+abstract: "Asistente de investigación académica en economía. Academic research assistant for economics."

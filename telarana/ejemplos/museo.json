@@ -1,0 +1,147 @@
+{
+  "tipo": "descriptivo",
+  "titulo_corto": "Museo municipal · ejemplo sintético",
+  "nucleo_corto": "Visitas locales",
+  "nodos": {
+    "N0": {
+      "presente": 1,
+      "ubicacion": "§1"
+    },
+    "N1": {
+      "presente": 0
+    },
+    "N2": {
+      "presente": 0
+    },
+    "N3": {
+      "presente": 0
+    },
+    "N4": {
+      "presente": 0
+    },
+    "N5": {
+      "presente": 1,
+      "ubicacion": "Tabla 1"
+    },
+    "N6": {
+      "presente": 1,
+      "ubicacion": "§2"
+    },
+    "N7": {
+      "presente": 1,
+      "ubicacion": "§3"
+    },
+    "N8": {
+      "presente": 0
+    },
+    "N9": {
+      "presente": 0
+    },
+    "N10": {
+      "presente": 0
+    },
+    "N11": {
+      "presente": 0
+    },
+    "N12": {
+      "presente": 0
+    },
+    "N13": {
+      "presente": 1,
+      "ubicacion": "§4"
+    },
+    "N14": {
+      "presente": 0
+    }
+  },
+  "conexiones": {
+    "E1": {
+      "presente": 0
+    },
+    "E2": {
+      "presente": 0
+    },
+    "E3": {
+      "presente": 0
+    },
+    "E4": {
+      "presente": 0
+    },
+    "E5": {
+      "presente": 0
+    },
+    "E6": {
+      "presente": 1,
+      "estado": "coherente",
+      "evidencia": "Tabla 1 y §2. Mismo mes y denominador."
+    },
+    "E7": {
+      "presente": 1,
+      "estado": "coherente",
+      "evidencia": "§2 y §3. Diferencia de 39 % y 30 %."
+    },
+    "E8": {
+      "presente": 0
+    },
+    "E9": {
+      "presente": 0
+    },
+    "E10": {
+      "presente": 0
+    },
+    "E11": {
+      "presente": 0
+    },
+    "E12": {
+      "presente": 0
+    },
+    "E13": {
+      "presente": 0
+    },
+    "E14": {
+      "presente": 0
+    },
+    "E15": {
+      "presente": 0
+    },
+    "E16": {
+      "presente": 0
+    },
+    "E17": {
+      "presente": 0
+    },
+    "E18": {
+      "presente": 1,
+      "estado": "coherente",
+      "evidencia": "§1 y §4. La respuesta se limita a junio."
+    },
+    "E19": {
+      "presente": 0
+    }
+  },
+  "proyecto": "Museos sintéticos",
+  "version": "1",
+  "anclas": {
+    "N0": [
+      "P1"
+    ],
+    "N5": [
+      "D1"
+    ],
+    "N6": [
+      "M1"
+    ],
+    "N7": [
+      "R1"
+    ],
+    "N13": [
+      "C1"
+    ],
+    "E7": [
+      "D1"
+    ],
+    "E18": [
+      "O1"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+# Resúmenes de economía y criterios editoriales
+
+Para una tesis en español, usá como preferencia unas 200 palabras en un párrafo autónomo. Respetá la extensión pedida y comprobá el conteo si la entrega fija un máximo. Partí del problema concreto e identificá país, población y período. Si un episodio reciente motiva una estimación histórica, fechá cada uno. Nombrá los datos y el método con el detalle necesario para entender la comparación. Elegí el hallazgo que responde la pregunta y, si una cifra ayuda, dale unidad, horizonte y denominador. Cerrá con su implicancia económica y con la limitación que cambie su lectura. Evitá inventarios de coeficientes, remisiones a tablas y siglas que el lector no pueda interpretar por sí solo.
+
+**Adaptación al destino.** Consultá el instructivo oficial vigente de la facultad o la revista y registrá el requisito pertinente para la entrega. Comprobá extensión, estructura del resumen, palabras clave, clasificación JEL y formato de citas y tablas cuando corresponda. Un límite de revista es un máximo de ese destino. La pauta institucional tiene prioridad sobre esta sugerencia.

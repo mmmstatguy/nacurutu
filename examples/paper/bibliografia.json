@@ -1,0 +1,13 @@
+{
+  "citas": [
+    "A",
+    "B"
+  ],
+  "obras": [
+    {
+      "id": "A",
+      "titulo": "Ejemplo ficticio",
+      "alcance": "solo resumen"
+    }
+  ]
+}

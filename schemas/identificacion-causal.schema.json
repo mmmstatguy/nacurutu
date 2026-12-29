@@ -1,0 +1,330 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bloque identificacion_causal (R35)",
+  "description": "Opcional en la codificación de la telaraña. Su ausencia significa control no registrado.",
+  "type": "object",
+  "required": [
+    "pretension",
+    "revisados",
+    "ubicaciones",
+    "pregunta_central_causal",
+    "hipotesis_explicita",
+    "contrafactual",
+    "supuestos",
+    "datos",
+    "cierre",
+    "respuesta_central",
+    "reformulacion_viable",
+    "evidencia"
+  ],
+  "properties": {
+    "etapa": {
+      "enum": [
+        "manuscrito",
+        "anteproyecto"
+      ]
+    },
+    "pretension": {
+      "enum": [
+        "presente",
+        "ausente"
+      ]
+    },
+    "revisados": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "pregunta",
+          "objetivos",
+          "hipotesis",
+          "diseno",
+          "resultados",
+          "resumen",
+          "conclusiones",
+          "implicancias"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "ubicaciones": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "pregunta",
+          "objetivos",
+          "hipotesis",
+          "diseno",
+          "resultados",
+          "resumen",
+          "conclusiones",
+          "implicancias"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "pregunta_central_causal": {
+      "type": "boolean"
+    },
+    "hipotesis_explicita": {
+      "type": "boolean"
+    },
+    "parametro": {
+      "type": "string"
+    },
+    "estrategia": {
+      "type": "string"
+    },
+    "contrafactual": {
+      "enum": [
+        "defendible",
+        "condicionado",
+        "no defendible",
+        "sin informacion",
+        "no corresponde"
+      ]
+    },
+    "supuestos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "supuesto",
+          "estado"
+        ],
+        "properties": {
+          "supuesto": {
+            "type": "string",
+            "minLength": 1
+          },
+          "estado": {
+            "enum": [
+              "respaldado",
+              "por verificar",
+              "incumplido",
+              "sin informacion"
+            ]
+          },
+          "pendiente": {
+            "type": "string",
+            "description": "Qué falta comprobar. Obligatorio si el estado es «por verificar», salvo en un anteproyecto"
+          },
+          "verificacion": {
+            "type": "string",
+            "description": "Cómo comprobarlo, o por qué no puede comprobarse de forma directa. Misma obligación"
+          }
+        }
+      }
+    },
+    "datos": {
+      "enum": [
+        "permiten",
+        "impiden",
+        "sin informacion"
+      ]
+    },
+    "cierre": {
+      "enum": [
+        "prudente",
+        "excesivo",
+        "sin cierre"
+      ]
+    },
+    "respuesta_central": {
+      "enum": [
+        "defendible",
+        "sin respuesta defendible",
+        "no evaluable"
+      ]
+    },
+    "reformulacion_viable": {
+      "enum": [
+        "si",
+        "no",
+        "sin evaluar"
+      ]
+    },
+    "evidencia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hallazgo": {
+      "type": "string",
+      "description": "Número D compartido con E5, E6, E16 o E18"
+    },
+    "acceso": {
+      "enum": [
+        "disponible",
+        "plausible",
+        "expectativa"
+      ]
+    },
+    "condicion": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "problema",
+        "correccion",
+        "recursos",
+        "factibilidad",
+        "criterio"
+      ],
+      "properties": {
+        "problema": {
+          "type": "string",
+          "minLength": 1
+        },
+        "correccion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recursos": {
+          "type": "string",
+          "minLength": 1
+        },
+        "factibilidad": {
+          "type": "string",
+          "minLength": 1
+        },
+        "criterio": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "$defs": {
+    "reformulacion": {
+      "title": "Reformulación de causal a descriptiva en una reentrega",
+      "type": "object",
+      "required": [
+        "componentes",
+        "pregunta_relevante",
+        "contribucion_defendible",
+        "objetivos_y_evidencia"
+      ],
+      "properties": {
+        "componentes": {
+          "type": "object",
+          "required": [
+            "titulo",
+            "problema",
+            "pregunta",
+            "objetivos",
+            "hipotesis",
+            "marco",
+            "estrategia",
+            "resultados",
+            "discusion",
+            "conclusiones",
+            "contribucion"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "titulo": {
+              "enum": [
+                "coherente",
+                "causal",
+                "sin revisar",
+                "no corresponde"
+              ]
+            },
+            "problema": {
+              "enum": [
+                "coherente",
+                "causal",
+                "sin revisar",
+                "no corresponde"
+              ]
+            },
+            "pregunta": {
+              "enum": [
+                "coherente",
+                "causal",
+                "sin revisar",
+                "no corresponde"
+              ]
+            },
+            "objetivos": {
+              "enum": [
+                "coherente",
+                "causal",
+                "sin revisar",
+                "no corresponde"
+              ]
+            },
+            "hipotesis": {
+              "enum": [
+                "coherente",
+                "causal",
+                "sin revisar",
+                "no corresponde"
+              ]
+            },
+            "marco": {
+              "enum": [
+                "coherente",
+                "causal",
+                "sin revisar",
+                "no corresponde"
+              ]
+            },
+            "estrategia": {
+              "enum": [
+                "coherente",
+                "causal",
+                "sin revisar",
+                "no corresponde"
+              ]
+            },
+            "resultados": {
+              "enum": [
+                "coherente",
+                "causal",
+                "sin revisar",
+                "no corresponde"
+              ]
+            },
+            "discusion": {
+              "enum": [
+                "coherente",
+                "causal",
+                "sin revisar",
+                "no corresponde"
+              ]
+            },
+            "conclusiones": {
+              "enum": [
+                "coherente",
+                "causal",
+                "sin revisar",
+                "no corresponde"
+              ]
+            },
+            "contribucion": {
+              "enum": [
+                "coherente",
+                "causal",
+                "sin revisar",
+                "no corresponde"
+              ]
+            }
+          }
+        },
+        "pregunta_relevante": {
+          "type": "boolean",
+          "description": "Booleano nativo. Un texto como \"no\" se rechaza"
+        },
+        "contribucion_defendible": {
+          "type": "boolean",
+          "description": "Booleano nativo"
+        },
+        "objetivos_y_evidencia": {
+          "type": "boolean",
+          "description": "Booleano nativo"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1238 @@
+{
+  "version": "1.0",
+  "descripcion": "Modelo lógico de referencia de la consistencia argumental en Economía, derivado de artículos con revisión de pares y completado con la norma de tesis.",
+  "n_articulos": {
+    "descriptivo": 8,
+    "empirico": 18
+  },
+  "severidades": {
+    "bloqueante": "si falla, la tesis no cumple los requisitos de coherencia",
+    "esencial": "presente en el 80 % o más de los artículos del tipo, o exigida por la norma de tesis",
+    "habitual": "presente en el 50 % a 79 %; su ausencia es una advertencia"
+  },
+  "evaluacion": {
+    "pasa": "presente y coherente",
+    "condicionada": "presente pero vale con una condición no declarada",
+    "falla": "ausente o rota"
+  },
+  "pesos": {
+    "bloqueante": 3,
+    "esencial": 2,
+    "habitual": 1
+  },
+  "reglas": [
+    {
+      "id": "U-N0",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "nodo": "N0"
+      },
+      "texto": "La tesis tiene núcleo (pregunta u objetivo).",
+      "severidad": "bloqueante",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "descriptivo": 1.0,
+          "empirico": 1.0
+        }
+      }
+    },
+    {
+      "id": "U-N1",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "nodo": "N1"
+      },
+      "texto": "La tesis tiene motivación.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "descriptivo": 1.0,
+          "empirico": 1.0
+        }
+      }
+    },
+    {
+      "id": "U-N2",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "nodo": "N2"
+      },
+      "texto": "La tesis tiene vacío y contribución.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "descriptivo": 1.0,
+          "empirico": 1.0
+        }
+      }
+    },
+    {
+      "id": "P-N3-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": null,
+      "exige": {
+        "nodo": "N3"
+      },
+      "texto": "La tesis tiene marco o mecanismo.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "contraste normativo",
+        "norma": "moderada",
+        "motivo": "Pauta de tesis de exigencia moderada."
+      }
+    },
+    {
+      "id": "P-N3-empirico",
+      "capa": "por tipo (empirico)",
+      "aplica_a": "empirico",
+      "si": null,
+      "exige": {
+        "nodo": "N3"
+      },
+      "texto": "La tesis tiene marco o mecanismo.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "empirico": 1.0
+        }
+      }
+    },
+    {
+      "id": "U-N5",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "nodo": "N5"
+      },
+      "texto": "La tesis tiene datos.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "descriptivo": 1.0,
+          "empirico": 1.0
+        }
+      }
+    },
+    {
+      "id": "U-N6",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "nodo": "N6"
+      },
+      "texto": "La tesis tiene estrategia.",
+      "severidad": "bloqueante",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "descriptivo": 1.0,
+          "empirico": 1.0
+        }
+      }
+    },
+    {
+      "id": "U-N7",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "nodo": "N7"
+      },
+      "texto": "La tesis tiene resultado principal.",
+      "severidad": "bloqueante",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "descriptivo": 1.0,
+          "empirico": 1.0
+        }
+      }
+    },
+    {
+      "id": "U-N8",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "nodo": "N8"
+      },
+      "texto": "La tesis tiene robustez.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "descriptivo": 1.0,
+          "empirico": 0.94
+        }
+      }
+    },
+    {
+      "id": "P-N9-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": null,
+      "exige": {
+        "nodo": "N9"
+      },
+      "texto": "La tesis tiene heterogeneidad.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "contraste normativo",
+        "norma": "moderada",
+        "motivo": "Pauta de tesis de exigencia moderada."
+      }
+    },
+    {
+      "id": "P-N9-empirico",
+      "capa": "por tipo (empirico)",
+      "aplica_a": "empirico",
+      "si": null,
+      "exige": {
+        "nodo": "N9"
+      },
+      "texto": "La tesis tiene heterogeneidad.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "empirico": 0.94
+        }
+      }
+    },
+    {
+      "id": "P-N10-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": null,
+      "exige": {
+        "nodo": "N10"
+      },
+      "texto": "La tesis tiene contraste con la literatura.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "norma de tesis",
+        "norma": "fuerte",
+        "motivo": "Pauta de tesis de exigencia fuerte."
+      }
+    },
+    {
+      "id": "P-N10-empirico",
+      "capa": "por tipo (empirico)",
+      "aplica_a": "empirico",
+      "si": null,
+      "exige": {
+        "nodo": "N10"
+      },
+      "texto": "La tesis tiene contraste con la literatura.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "empirico": 0.94
+        }
+      }
+    },
+    {
+      "id": "U-N11",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "nodo": "N11"
+      },
+      "texto": "La tesis tiene limitaciones.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "descriptivo": 1.0,
+          "empirico": 1.0
+        }
+      }
+    },
+    {
+      "id": "P-N12-descriptivo",
+      "capa": "por tipo (descriptivo)",
+      "aplica_a": "descriptivo",
+      "si": null,
+      "exige": {
+        "nodo": "N12"
+      },
+      "texto": "La tesis tiene implicancias.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "descriptivo": 1.0
+        }
+      }
+    },
+    {
+      "id": "P-N12-empirico",
+      "capa": "contraste normativo",
+      "aplica_a": "empirico",
+      "si": null,
+      "exige": {
+        "nodo": "N12"
+      },
+      "texto": "La tesis tiene implicancias.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "norma de tesis",
+        "norma": "fuerte",
+        "motivo": "Pauta de tesis de exigencia fuerte."
+      }
+    },
+    {
+      "id": "U-N13",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "nodo": "N13"
+      },
+      "texto": "La tesis tiene conclusión.",
+      "severidad": "bloqueante",
+      "fundamento": {
+        "fuente": "artículos",
+        "p_por_tipo": {
+          "descriptivo": 1.0,
+          "empirico": 1.0
+        }
+      }
+    },
+    {
+      "id": "P-N14-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": null,
+      "exige": {
+        "nodo": "N14"
+      },
+      "texto": "La tesis tiene preguntas abiertas.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "contraste normativo",
+        "norma": "moderada",
+        "motivo": "Pauta de tesis de exigencia moderada."
+      }
+    },
+    {
+      "id": "P-N14-empirico",
+      "capa": "contraste normativo",
+      "aplica_a": "empirico",
+      "si": null,
+      "exige": {
+        "nodo": "N14"
+      },
+      "texto": "La tesis tiene preguntas abiertas.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "contraste normativo",
+        "norma": "moderada",
+        "motivo": "Pauta de tesis de exigencia moderada."
+      }
+    },
+    {
+      "id": "P-N4-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": null,
+      "exige": {
+        "nodo": "N4"
+      },
+      "texto": "La tesis tiene hipótesis o predicciones.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "contraste normativo",
+        "norma": "moderada",
+        "motivo": "Pauta de tesis de exigencia moderada."
+      }
+    },
+    {
+      "id": "P-N4-empirico",
+      "capa": "contraste normativo",
+      "aplica_a": "empirico",
+      "si": null,
+      "exige": {
+        "nodo": "N4"
+      },
+      "texto": "La tesis tiene hipótesis o predicciones.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "norma de tesis",
+        "norma": "fuerte",
+        "motivo": "Pauta de tesis de exigencia fuerte."
+      }
+    },
+    {
+      "id": "U-E1",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "conexion": "E1",
+        "de": "N1",
+        "a": "N0"
+      },
+      "texto": "La motivación justifica la pregunta.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "todos": {
+          "p": 1.0,
+          "n": 26,
+          "ic95": [
+            0.87,
+            1.0
+          ]
+        },
+        "por_tipo": {
+          "descriptivo": {
+            "p": 1.0,
+            "n": 8,
+            "ic95": [
+              0.68,
+              1.0
+            ]
+          },
+          "empirico": {
+            "p": 1.0,
+            "n": 18,
+            "ic95": [
+              0.82,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "U-E2",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "conexion": "E2",
+        "de": "N2",
+        "a": "N0"
+      },
+      "texto": "El vacío delimita la pregunta.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "todos": {
+          "p": 0.96,
+          "n": 26,
+          "ic95": [
+            0.81,
+            0.99
+          ]
+        },
+        "por_tipo": {
+          "descriptivo": {
+            "p": 1.0,
+            "n": 8,
+            "ic95": [
+              0.68,
+              1.0
+            ]
+          },
+          "empirico": {
+            "p": 0.94,
+            "n": 18,
+            "ic95": [
+              0.74,
+              0.99
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "P-E3-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": {
+        "nodo": "N4"
+      },
+      "exige": {
+        "conexion": "E3",
+        "de": "N3",
+        "a": "N4"
+      },
+      "texto": "Si hay hipótesis o predicciones, el marco genera las hipótesis.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "norma de tesis",
+        "norma": "fuerte",
+        "motivo": "Pauta de tesis de exigencia fuerte."
+      }
+    },
+    {
+      "id": "P-E3-empirico",
+      "capa": "por tipo (empirico)",
+      "aplica_a": "empirico",
+      "si": {
+        "nodo": "N4"
+      },
+      "exige": {
+        "conexion": "E3",
+        "de": "N3",
+        "a": "N4"
+      },
+      "texto": "Si hay hipótesis o predicciones, el marco genera las hipótesis.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "frecuencia": {
+          "p": 1.0,
+          "n": 18,
+          "ic95": [
+            0.82,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "P-E4-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": {
+        "nodo": "N4"
+      },
+      "exige": {
+        "conexion": "E4",
+        "de": "N0",
+        "a": "N4"
+      },
+      "texto": "Si hay hipótesis o predicciones, las hipótesis responden a la pregunta.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "norma de tesis",
+        "norma": "fuerte",
+        "motivo": "Pauta de tesis de exigencia fuerte."
+      }
+    },
+    {
+      "id": "P-E4-empirico",
+      "capa": "por tipo (empirico)",
+      "aplica_a": "empirico",
+      "si": {
+        "nodo": "N4"
+      },
+      "exige": {
+        "conexion": "E4",
+        "de": "N0",
+        "a": "N4"
+      },
+      "texto": "Si hay hipótesis o predicciones, las hipótesis responden a la pregunta.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "frecuencia": {
+          "p": 1.0,
+          "n": 18,
+          "ic95": [
+            0.82,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "P-E5-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": {
+        "nodo": "N4"
+      },
+      "exige": {
+        "conexion": "E5",
+        "de": "N4",
+        "a": "N6"
+      },
+      "texto": "Si hay hipótesis o predicciones, el método se elige para contrastar las hipótesis o responder la pregunta.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "norma de tesis",
+        "norma": "fuerte",
+        "motivo": "Pauta de tesis de exigencia fuerte."
+      }
+    },
+    {
+      "id": "P-E5-empirico",
+      "capa": "por tipo (empirico)",
+      "aplica_a": "empirico",
+      "si": {
+        "nodo": "N4"
+      },
+      "exige": {
+        "conexion": "E5",
+        "de": "N4",
+        "a": "N6"
+      },
+      "texto": "Si hay hipótesis o predicciones, el método se elige para contrastar las hipótesis o responder la pregunta.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "frecuencia": {
+          "p": 1.0,
+          "n": 18,
+          "ic95": [
+            0.82,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "U-E6",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "conexion": "E6",
+        "de": "N5",
+        "a": "N6"
+      },
+      "texto": "Los datos permiten aplicar el método.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "todos": {
+          "p": 1.0,
+          "n": 26,
+          "ic95": [
+            0.87,
+            1.0
+          ]
+        },
+        "por_tipo": {
+          "descriptivo": {
+            "p": 1.0,
+            "n": 8,
+            "ic95": [
+              0.68,
+              1.0
+            ]
+          },
+          "empirico": {
+            "p": 1.0,
+            "n": 18,
+            "ic95": [
+              0.82,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "U-E7",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "conexion": "E7",
+        "de": "N6",
+        "a": "N7"
+      },
+      "texto": "El resultado sale del método.",
+      "severidad": "bloqueante",
+      "fundamento": {
+        "fuente": "artículos",
+        "todos": {
+          "p": 1.0,
+          "n": 26,
+          "ic95": [
+            0.87,
+            1.0
+          ]
+        },
+        "por_tipo": {
+          "descriptivo": {
+            "p": 1.0,
+            "n": 8,
+            "ic95": [
+              0.68,
+              1.0
+            ]
+          },
+          "empirico": {
+            "p": 1.0,
+            "n": 18,
+            "ic95": [
+              0.82,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "U-E8",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": {
+        "nodo": "N4"
+      },
+      "exige": {
+        "conexion": "E8",
+        "de": "N7",
+        "a": "N4"
+      },
+      "texto": "Si hay hipótesis o predicciones, el resultado se evalúa contra la hipótesis o la pregunta.",
+      "severidad": "bloqueante",
+      "fundamento": {
+        "fuente": "artículos",
+        "todos": {
+          "p": 1.0,
+          "n": 24,
+          "ic95": [
+            0.86,
+            1.0
+          ]
+        },
+        "por_tipo": {
+          "descriptivo": {
+            "p": 1.0,
+            "n": 6,
+            "ic95": [
+              0.61,
+              1.0
+            ]
+          },
+          "empirico": {
+            "p": 1.0,
+            "n": 18,
+            "ic95": [
+              0.82,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "P-E9-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": {
+        "nodo": "N3"
+      },
+      "exige": {
+        "conexion": "E9",
+        "de": "N7",
+        "a": "N3"
+      },
+      "texto": "Si hay marco o mecanismo, el resultado se interpreta con el marco.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "contraste normativo",
+        "norma": "moderada",
+        "motivo": "Pauta de tesis de exigencia moderada."
+      }
+    },
+    {
+      "id": "P-E9-empirico",
+      "capa": "por tipo (empirico)",
+      "aplica_a": "empirico",
+      "si": {
+        "nodo": "N3"
+      },
+      "exige": {
+        "conexion": "E9",
+        "de": "N7",
+        "a": "N3"
+      },
+      "texto": "Si hay marco o mecanismo, el resultado se interpreta con el marco.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "frecuencia": {
+          "p": 1.0,
+          "n": 18,
+          "ic95": [
+            0.82,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "U-E10",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": {
+        "nodo": "N8"
+      },
+      "exige": {
+        "conexion": "E10",
+        "de": "N8",
+        "a": "N7"
+      },
+      "texto": "Si hay robustez, la robustez sostiene el resultado.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "todos": {
+          "p": 1.0,
+          "n": 25,
+          "ic95": [
+            0.87,
+            1.0
+          ]
+        },
+        "por_tipo": {
+          "descriptivo": {
+            "p": 1.0,
+            "n": 8,
+            "ic95": [
+              0.68,
+              1.0
+            ]
+          },
+          "empirico": {
+            "p": 1.0,
+            "n": 17,
+            "ic95": [
+              0.82,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "P-E11-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": {
+        "nodo": "N9"
+      },
+      "exige": {
+        "conexion": "E11",
+        "de": "N9",
+        "a": "N3"
+      },
+      "texto": "Si hay heterogeneidad, la heterogeneidad vuelve al mecanismo.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "contraste normativo",
+        "norma": "moderada",
+        "motivo": "Pauta de tesis de exigencia moderada."
+      }
+    },
+    {
+      "id": "P-E11-empirico",
+      "capa": "contraste normativo",
+      "aplica_a": "empirico",
+      "si": {
+        "nodo": "N9"
+      },
+      "exige": {
+        "conexion": "E11",
+        "de": "N9",
+        "a": "N3"
+      },
+      "texto": "Si hay heterogeneidad, la heterogeneidad vuelve al mecanismo.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "contraste normativo",
+        "norma": "moderada",
+        "motivo": "Pauta de tesis de exigencia moderada."
+      }
+    },
+    {
+      "id": "P-E12-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": {
+        "nodo": "N10"
+      },
+      "exige": {
+        "conexion": "E12",
+        "de": "N7",
+        "a": "N10"
+      },
+      "texto": "Si hay contraste con la literatura, el resultado se compara con la literatura.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "norma de tesis",
+        "norma": "fuerte",
+        "motivo": "Pauta de tesis de exigencia fuerte."
+      }
+    },
+    {
+      "id": "P-E12-empirico",
+      "capa": "por tipo (empirico)",
+      "aplica_a": "empirico",
+      "si": {
+        "nodo": "N10"
+      },
+      "exige": {
+        "conexion": "E12",
+        "de": "N7",
+        "a": "N10"
+      },
+      "texto": "Si hay contraste con la literatura, el resultado se compara con la literatura.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "frecuencia": {
+          "p": 1.0,
+          "n": 17,
+          "ic95": [
+            0.82,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "P-E13-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": {
+        "nodo": "N10"
+      },
+      "exige": {
+        "conexion": "E13",
+        "de": "N10",
+        "a": "N2"
+      },
+      "texto": "Si hay contraste con la literatura, la discusión retoma la contribución.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "contraste normativo",
+        "norma": "moderada",
+        "motivo": "Pauta de tesis de exigencia moderada."
+      }
+    },
+    {
+      "id": "P-E13-empirico",
+      "capa": "contraste normativo",
+      "aplica_a": "empirico",
+      "si": {
+        "nodo": "N10"
+      },
+      "exige": {
+        "conexion": "E13",
+        "de": "N10",
+        "a": "N2"
+      },
+      "texto": "Si hay contraste con la literatura, la discusión retoma la contribución.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "contraste normativo",
+        "norma": "moderada",
+        "motivo": "Pauta de tesis de exigencia moderada."
+      }
+    },
+    {
+      "id": "U-E14",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": {
+        "nodo": "N11"
+      },
+      "exige": {
+        "conexion": "E14",
+        "de": "N6",
+        "a": "N11"
+      },
+      "texto": "Si hay limitaciones, las limitaciones salen del método o los datos.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "todos": {
+          "p": 1.0,
+          "n": 26,
+          "ic95": [
+            0.87,
+            1.0
+          ]
+        },
+        "por_tipo": {
+          "descriptivo": {
+            "p": 1.0,
+            "n": 8,
+            "ic95": [
+              0.68,
+              1.0
+            ]
+          },
+          "empirico": {
+            "p": 1.0,
+            "n": 18,
+            "ic95": [
+              0.82,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "P-E15-descriptivo",
+      "capa": "por tipo (descriptivo)",
+      "aplica_a": "descriptivo",
+      "si": {
+        "nodo": "N11"
+      },
+      "exige": {
+        "conexion": "E15",
+        "de": "N11",
+        "a": "N13"
+      },
+      "texto": "Si hay limitaciones, las limitaciones condicionan la conclusión.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "frecuencia": {
+          "p": 1.0,
+          "n": 8,
+          "ic95": [
+            0.68,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "P-E15-empirico",
+      "capa": "contraste normativo",
+      "aplica_a": "empirico",
+      "si": {
+        "nodo": "N11"
+      },
+      "exige": {
+        "conexion": "E15",
+        "de": "N11",
+        "a": "N13"
+      },
+      "texto": "Si hay limitaciones, las limitaciones condicionan la conclusión.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "norma de tesis",
+        "norma": "fuerte",
+        "motivo": "Pauta de tesis de exigencia fuerte."
+      }
+    },
+    {
+      "id": "P-E16-descriptivo",
+      "capa": "por tipo (descriptivo)",
+      "aplica_a": "descriptivo",
+      "si": {
+        "nodo": "N12"
+      },
+      "exige": {
+        "conexion": "E16",
+        "de": "N7",
+        "a": "N12"
+      },
+      "texto": "Si hay implicancias, las implicancias salen del resultado.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "artículos",
+        "frecuencia": {
+          "p": 1.0,
+          "n": 8,
+          "ic95": [
+            0.68,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "P-E16-empirico",
+      "capa": "contraste normativo",
+      "aplica_a": "empirico",
+      "si": {
+        "nodo": "N12"
+      },
+      "exige": {
+        "conexion": "E16",
+        "de": "N7",
+        "a": "N12"
+      },
+      "texto": "Si hay implicancias, las implicancias salen del resultado.",
+      "severidad": "esencial",
+      "fundamento": {
+        "fuente": "norma de tesis",
+        "norma": "fuerte",
+        "motivo": "Pauta de tesis de exigencia fuerte."
+      }
+    },
+    {
+      "id": "P-E17-descriptivo",
+      "capa": "por tipo (descriptivo)",
+      "aplica_a": "descriptivo",
+      "si": {
+        "nodo": "N12"
+      },
+      "exige": {
+        "conexion": "E17",
+        "de": "N11",
+        "a": "N12"
+      },
+      "texto": "Si hay implicancias, las limitaciones acotan las implicancias.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "artículos",
+        "frecuencia": {
+          "p": 0.5,
+          "n": 8,
+          "ic95": [
+            0.22,
+            0.78
+          ]
+        }
+      }
+    },
+    {
+      "id": "P-E17-empirico",
+      "capa": "por tipo (empirico)",
+      "aplica_a": "empirico",
+      "si": {
+        "nodo": "N12"
+      },
+      "exige": {
+        "conexion": "E17",
+        "de": "N11",
+        "a": "N12"
+      },
+      "texto": "Si hay implicancias, las limitaciones acotan las implicancias.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "artículos",
+        "frecuencia": {
+          "p": 0.61,
+          "n": 18,
+          "ic95": [
+            0.39,
+            0.8
+          ]
+        }
+      }
+    },
+    {
+      "id": "U-E18",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "conexion": "E18",
+        "de": "N13",
+        "a": "N0"
+      },
+      "texto": "La conclusión responde la pregunta.",
+      "severidad": "bloqueante",
+      "fundamento": {
+        "fuente": "artículos",
+        "todos": {
+          "p": 1.0,
+          "n": 26,
+          "ic95": [
+            0.87,
+            1.0
+          ]
+        },
+        "por_tipo": {
+          "descriptivo": {
+            "p": 1.0,
+            "n": 8,
+            "ic95": [
+              0.68,
+              1.0
+            ]
+          },
+          "empirico": {
+            "p": 1.0,
+            "n": 18,
+            "ic95": [
+              0.82,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "P-E19-descriptivo",
+      "capa": "contraste normativo",
+      "aplica_a": "descriptivo",
+      "si": {
+        "nodo": "N14"
+      },
+      "exige": {
+        "conexion": "E19",
+        "de": "N13",
+        "a": "N14"
+      },
+      "texto": "Si hay preguntas abiertas, el cierre declara lo abierto.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "contraste normativo",
+        "norma": "moderada",
+        "motivo": "Pauta de tesis de exigencia moderada."
+      }
+    },
+    {
+      "id": "P-E19-empirico",
+      "capa": "contraste normativo",
+      "aplica_a": "empirico",
+      "si": {
+        "nodo": "N14"
+      },
+      "exige": {
+        "conexion": "E19",
+        "de": "N13",
+        "a": "N14"
+      },
+      "texto": "Si hay preguntas abiertas, el cierre declara lo abierto.",
+      "severidad": "habitual",
+      "fundamento": {
+        "fuente": "contraste normativo",
+        "norma": "moderada",
+        "motivo": "Pauta de tesis de exigencia moderada."
+      }
+    },
+    {
+      "id": "C-cadena",
+      "capa": "universal",
+      "aplica_a": "todos",
+      "si": null,
+      "exige": {
+        "cadena": [
+          "E7",
+          "E8",
+          "E18"
+        ]
+      },
+      "texto": "La cadena central está entera: el resultado sale del método, se evalúa contra la hipótesis o la pregunta, y la conclusión responde la pregunta.",
+      "severidad": "bloqueante",
+      "fundamento": {
+        "fuente": "estructura",
+        "motivo": "el argumento cierra sobre sí mismo"
+      }
+    }
+  ]
+}
